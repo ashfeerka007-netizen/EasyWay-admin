@@ -1,0 +1,16 @@
+{
+  "name": "Easy Way — Operations, Delivery & Accounts",
+  "short_name": "Easy Way",
+  "description": "Internal hyperlocal shopping, delivery dispatch, and double-entry accounts demonstration platform.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F7F9F8",
+  "theme_color": "#087A58",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

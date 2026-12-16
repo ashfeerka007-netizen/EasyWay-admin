@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Production build & TS incremental cache
+dist/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.*
+
+# macOS / Editor
+.DS_Store
+.vscode/
+.idea/
